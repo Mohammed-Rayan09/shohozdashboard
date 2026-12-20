@@ -1,0 +1,743 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ShohozDashboard 0.8.5\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "ShohozDashboard"
+msgstr "ShohozDashboard"
+
+msgid "Sign in to continue to your business dashboard."
+msgstr "আপনার বিজনেস ড্যাশবোর্ডে যেতে লগইন করুন।"
+
+msgid "Sign in"
+msgstr "লগইন করুন"
+
+msgid "Sign out"
+msgstr "লগআউট"
+
+msgid "Username or email"
+msgstr "ইউজারনেম বা ইমেইল"
+
+msgid "Password"
+msgstr "পাসওয়ার্ড"
+
+msgid "Keep me signed in"
+msgstr "আমাকে লগইন রাখুন"
+
+msgid "Invalid username or password."
+msgstr "ইউজারনেম বা পাসওয়ার্ড সঠিক নয়।"
+
+msgid "Your session expired. Please try again."
+msgstr "আপনার সেশনের মেয়াদ শেষ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।"
+
+msgid "Too many failed attempts. Please try again in 15 minutes."
+msgstr "অনেকবার ভুল চেষ্টা হয়েছে। ১৫ মিনিট পরে আবার চেষ্টা করুন।"
+
+msgid "This account does not have access to the business dashboard."
+msgstr "এই অ্যাকাউন্টের বিজনেস ড্যাশবোর্ডে প্রবেশের অনুমতি নেই।"
+
+msgid "Access denied"
+msgstr "প্রবেশাধিকার নেই"
+
+msgid "Signed in as %s"
+msgstr "%s হিসেবে লগইন করা আছে"
+
+msgid "Modules available to you"
+msgstr "আপনার জন্য উপলব্ধ মডিউল"
+
+msgid "The dashboard screens are coming soon."
+msgstr "ড্যাশবোর্ডের স্ক্রিনগুলো শীঘ্রই আসছে।"
+
+msgid "Business Owner"
+msgstr "ব্যবসার মালিক"
+
+msgid "Business Manager"
+msgstr "ম্যানেজার"
+
+msgid "Business Staff"
+msgstr "স্টাফ"
+
+msgid "Overview"
+msgstr "ওভারভিউ"
+
+msgid "Orders"
+msgstr "অর্ডার"
+
+msgid "Products"
+msgstr "পণ্য"
+
+msgid "Inventory"
+msgstr "ইনভেন্টরি"
+
+msgid "Customers"
+msgstr "গ্রাহক"
+
+msgid "Delivery & Courier"
+msgstr "ডেলিভারি ও কুরিয়ার"
+
+msgid "Finance & Accounts"
+msgstr "ফাইন্যান্স ও হিসাব"
+
+msgid "Reports & Analytics"
+msgstr "রিপোর্ট ও বিশ্লেষণ"
+
+msgid "Staff & Permissions"
+msgstr "স্টাফ ও পারমিশন"
+
+msgid "Website Management"
+msgstr "ওয়েবসাইট ম্যানেজমেন্ট"
+
+msgid "Settings"
+msgstr "সেটিংস"
+
+msgid "Main navigation"
+msgstr "প্রধান নেভিগেশন"
+
+msgid "Open menu"
+msgstr "মেনু খুলুন"
+
+msgid "Close menu"
+msgstr "মেনু বন্ধ করুন"
+
+msgid "JavaScript is required to use the dashboard."
+msgstr "ড্যাশবোর্ড ব্যবহার করতে JavaScript চালু থাকতে হবে।"
+
+msgid "Pending payment"
+msgstr "পেমেন্টের অপেক্ষায়"
+
+msgid "Processing"
+msgstr "প্রসেসিং"
+
+msgid "On hold"
+msgstr "হোল্ডে আছে"
+
+msgid "Completed"
+msgstr "সম্পন্ন"
+
+msgid "Cancelled"
+msgstr "বাতিল"
+
+msgid "Refunded"
+msgstr "ফেরত দেওয়া হয়েছে"
+
+msgid "Failed"
+msgstr "ব্যর্থ"
+
+msgid "Welcome, %s"
+msgstr "স্বাগতম, %s"
+
+msgid "A snapshot of your business right now."
+msgstr "এই মুহূর্তে আপনার ব্যবসার চিত্র।"
+
+msgid "Refresh"
+msgstr "রিফ্রেশ"
+
+msgid "Loading…"
+msgstr "লোড হচ্ছে…"
+
+msgid "Could not load the data. Please try again."
+msgstr "ডেটা লোড করা যায়নি। আবার চেষ্টা করুন।"
+
+msgid "Try again"
+msgstr "আবার চেষ্টা করুন"
+
+msgid "This module is coming in a later phase."
+msgstr "এই মডিউলটি পরবর্তী ধাপে আসছে।"
+
+msgid "Page not found."
+msgstr "পেজটি পাওয়া যায়নি।"
+
+msgid "You do not have access to this section."
+msgstr "এই অংশে আপনার প্রবেশাধিকার নেই।"
+
+msgid "The site timezone is UTC, so “today” counts may be off by a few hours. Ask the administrator to set it to Asia/Dhaka."
+msgstr "সাইটের টাইমজোন UTC হওয়ায় “আজকের” সংখ্যা কয়েক ঘণ্টা এদিক-ওদিক হতে পারে। অ্যাডমিনকে টাইমজোন Asia/Dhaka করতে বলুন।"
+
+msgid "Today’s orders"
+msgstr "আজকের অর্ডার"
+
+msgid "Since midnight, site time"
+msgstr "মধ্যরাত থেকে, সাইটের সময় অনুযায়ী"
+
+msgid "Processing orders"
+msgstr "প্রসেসিং অর্ডার"
+
+msgid "Need action"
+msgstr "পদক্ষেপ দরকার"
+
+msgid "On-hold orders"
+msgstr "হোল্ডে থাকা অর্ডার"
+
+msgid "Waiting for payment or review"
+msgstr "পেমেন্ট বা যাচাইয়ের অপেক্ষায়"
+
+msgid "Out-of-stock products"
+msgstr "স্টক শেষ পণ্য"
+
+msgid "Need restocking"
+msgstr "নতুন স্টক দরকার"
+
+msgid "Published products"
+msgstr "প্রকাশিত পণ্য"
+
+msgid "Visible in your shop"
+msgstr "আপনার দোকানে দেখা যাচ্ছে"
+
+msgid "Registered customers"
+msgstr "নিবন্ধিত গ্রাহক"
+
+msgid "Accounts with the customer role"
+msgstr "কাস্টমার অ্যাকাউন্ট"
+
+msgid "Orders by status"
+msgstr "স্ট্যাটাস অনুযায়ী অর্ডার"
+
+msgid "Recent orders"
+msgstr "সাম্প্রতিক অর্ডার"
+
+msgid "Order"
+msgstr "অর্ডার"
+
+msgid "Customer"
+msgstr "গ্রাহক"
+
+msgid "Status"
+msgstr "স্ট্যাটাস"
+
+msgid "Date"
+msgstr "তারিখ"
+
+msgid "Total"
+msgstr "মোট"
+
+msgid "Guest"
+msgstr "অতিথি"
+
+msgid "No orders yet."
+msgstr "এখনো কোনো অর্ডার নেই।"
+
+msgid "Change language"
+msgstr "ভাষা পরিবর্তন করুন"
+
+msgid "Search by order number, name, email, phone or product"
+msgstr "অর্ডার নম্বর, নাম, ইমেইল, ফোন বা পণ্য দিয়ে খুঁজুন"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "All"
+msgstr "সব"
+
+msgid "From"
+msgstr "শুরুর তারিখ"
+
+msgid "To"
+msgstr "শেষ তারিখ"
+
+msgid "Payment method"
+msgstr "পেমেন্ট পদ্ধতি"
+
+msgid "All payment methods"
+msgstr "সব পেমেন্ট পদ্ধতি"
+
+msgid "Reset filters"
+msgstr "ফিল্টার রিসেট করুন"
+
+msgid "No orders match your filters."
+msgstr "আপনার ফিল্টারের সঙ্গে মেলে এমন কোনো অর্ডার নেই।"
+
+msgid "Page {page} of {pages}"
+msgstr "পৃষ্ঠা {page} / {pages}"
+
+msgid "{n} orders"
+msgstr "{n}টি অর্ডার"
+
+msgid "Previous"
+msgstr "আগের"
+
+msgid "Next"
+msgstr "পরের"
+
+msgid "Back to orders"
+msgstr "অর্ডারে ফিরে যান"
+
+msgid "Order #{n}"
+msgstr "অর্ডার #{n}"
+
+msgid "Print invoice"
+msgstr "ইনভয়েস প্রিন্ট করুন"
+
+msgid "Billing address"
+msgstr "বিলিং ঠিকানা"
+
+msgid "Shipping address"
+msgstr "শিপিং ঠিকানা"
+
+msgid "Payment"
+msgstr "পেমেন্ট"
+
+msgid "Items"
+msgstr "আইটেম"
+
+msgid "Order notes"
+msgstr "অর্ডারের নোট"
+
+msgid "Activity"
+msgstr "কার্যকলাপ"
+
+msgid "Update status"
+msgstr "স্ট্যাটাস আপডেট"
+
+msgid "New status"
+msgstr "নতুন স্ট্যাটাস"
+
+msgid "Note (optional)"
+msgstr "নোট (ঐচ্ছিক)"
+
+msgid "Update"
+msgstr "আপডেট করুন"
+
+msgid "Status updated."
+msgstr "স্ট্যাটাস আপডেট হয়েছে।"
+
+msgid "The order already has this status."
+msgstr "অর্ডারটির স্ট্যাটাস আগে থেকেই এটি।"
+
+msgid "This order was changed by someone else. The latest data has been loaded."
+msgstr "অর্ডারটি অন্য কেউ বদলে দিয়েছেন। সর্বশেষ তথ্য লোড করা হয়েছে।"
+
+msgid "Could not update the status."
+msgstr "স্ট্যাটাস আপডেট করা যায়নি।"
+
+msgid "Order not found."
+msgstr "অর্ডারটি পাওয়া যায়নি।"
+
+msgid "Product"
+msgstr "পণ্য"
+
+msgid "Qty"
+msgstr "পরিমাণ"
+
+msgid "Price"
+msgstr "মূল্য"
+
+msgid "Subtotal"
+msgstr "উপমোট"
+
+msgid "Discount"
+msgstr "ছাড়"
+
+msgid "Shipping"
+msgstr "শিপিং"
+
+msgid "Fees"
+msgstr "ফি"
+
+msgid "Tax"
+msgstr "কর"
+
+msgid "Customer note"
+msgstr "গ্রাহকের নোট"
+
+msgid "Transaction ID"
+msgstr "ট্রানজেকশন আইডি"
+
+msgid "Paid on"
+msgstr "পরিশোধের তারিখ"
+
+msgid "Placed on"
+msgstr "অর্ডারের সময়"
+
+msgid "Coupons"
+msgstr "কুপন"
+
+msgid "No notes."
+msgstr "কোনো নোট নেই।"
+
+msgid "No activity yet."
+msgstr "এখনো কোনো কার্যকলাপ নেই।"
+
+msgid "Private note"
+msgstr "ব্যক্তিগত নোট"
+
+msgid "Status changed from {from} to {to}"
+msgstr "স্ট্যাটাস {from} থেকে {to} করা হয়েছে"
+
+msgid "by {user}"
+msgstr "{user} কর্তৃক"
+
+msgid "Refunds are handled in WooCommerce."
+msgstr "রিফান্ড WooCommerce-এ করতে হয়।"
+
+msgid "Invoice #%s"
+msgstr "ইনভয়েস #%s"
+
+msgid "Print"
+msgstr "প্রিন্ট"
+
+msgid "Back to order"
+msgstr "অর্ডারে ফিরুন"
+
+msgid "Invoice"
+msgstr "ইনভয়েস"
+
+msgid "Bill to"
+msgstr "বিলের প্রাপক"
+
+msgid "Ship to"
+msgstr "ডেলিভারির ঠিকানা"
+
+msgid "Thank you for your order."
+msgstr "আপনার অর্ডারের জন্য ধন্যবাদ।"
+
+msgid "Status updated, but a notification email could not be sent. Please check your site's email settings."
+msgstr "স্ট্যাটাস আপডেট হয়েছে, কিন্তু নোটিফিকেশন ইমেইল পাঠানো যায়নি। সাইটের ইমেইল সেটিং যাচাই করুন।"
+
+msgid "Manage your store catalogue from here."
+msgstr "এখান থেকে আপনার স্টোরের পণ্য পরিচালনা করুন।"
+msgid "{n} products"
+msgstr "{n}টি পণ্য"
+msgid "Add product"
+msgstr "নতুন পণ্য যোগ করুন"
+msgid "Edit product"
+msgstr "পণ্য সম্পাদনা"
+msgid "Back to products"
+msgstr "পণ্যের তালিকায় ফিরুন"
+msgid "Search products by name"
+msgstr "পণ্যের নাম দিয়ে খুঁজুন"
+msgid "All statuses"
+msgstr "সব স্ট্যাটাস"
+msgid "All categories"
+msgstr "সব ক্যাটাগরি"
+msgid "All stock statuses"
+msgstr "সব স্টক স্ট্যাটাস"
+msgid "In stock"
+msgstr "স্টকে আছে"
+msgid "Out of stock"
+msgstr "স্টক শেষ"
+msgid "On backorder"
+msgstr "ব্যাকঅর্ডারে"
+msgid "Published"
+msgstr "প্রকাশিত"
+msgid "Draft"
+msgstr "খসড়া"
+msgid "Pending review"
+msgstr "পর্যালোচনার অপেক্ষায়"
+msgid "Private"
+msgstr "প্রাইভেট"
+msgid "No products found."
+msgstr "কোনো পণ্য পাওয়া যায়নি।"
+msgid "Product"
+msgstr "পণ্য"
+msgid "SKU"
+msgstr "SKU"
+msgid "Price"
+msgstr "দাম"
+msgid "Stock"
+msgstr "স্টক"
+msgid "Status"
+msgstr "স্ট্যাটাস"
+msgid "Actions"
+msgstr "অ্যাকশন"
+msgid "Edit"
+msgstr "সম্পাদনা"
+msgid "Product name"
+msgstr "পণ্যের নাম"
+msgid "Regular price"
+msgstr "নিয়মিত মূল্য"
+msgid "Sale price"
+msgstr "অফার মূল্য"
+msgid "Short description"
+msgstr "সংক্ষিপ্ত বিবরণ"
+msgid "Description"
+msgstr "বিস্তারিত বিবরণ"
+msgid "Categories"
+msgstr "ক্যাটাগরি"
+msgid "Product image"
+msgstr "পণ্যের ছবি"
+msgid "No image selected"
+msgstr "কোনো ছবি নির্বাচন করা হয়নি"
+msgid "Uploading image…"
+msgstr "ছবি আপলোড হচ্ছে…"
+msgid "Image uploaded."
+msgstr "ছবি আপলোড হয়েছে।"
+msgid "Image upload failed."
+msgstr "ছবি আপলোড করা যায়নি।"
+msgid "This release creates and edits simple products. Other product types are view-only."
+msgstr "এই সংস্করণে Simple Product তৈরি ও সম্পাদনা করা যাবে। অন্য ধরনের পণ্য শুধু দেখা যাবে।"
+msgid "Product status"
+msgstr "পণ্যের স্ট্যাটাস"
+msgid "Stock status"
+msgstr "স্টকের অবস্থা"
+msgid "Manage stock quantity"
+msgstr "স্টকের পরিমাণ পরিচালনা করুন"
+msgid "Stock quantity"
+msgstr "স্টকের পরিমাণ"
+msgid "Save product"
+msgstr "পণ্য সংরক্ষণ করুন"
+msgid "Saving…"
+msgstr "সংরক্ষণ হচ্ছে…"
+msgid "Could not save the product."
+msgstr "পণ্য সংরক্ষণ করা যায়নি।"
+msgid "Cancel"
+msgstr "বাতিল"
+msgid "Move to trash"
+msgstr "ট্র্যাশে পাঠান"
+msgid "Move this product to the WordPress trash?"
+msgstr "এই পণ্যটি কি WordPress ট্র্যাশে পাঠাতে চান?"
+msgid "Could not move the product to trash."
+msgstr "পণ্যটি ট্র্যাশে পাঠানো যায়নি।"
+msgid "Product details"
+msgstr "পণ্যের বিবরণ"
+msgid "This product type is currently view-only. Editing is available for simple products."
+msgstr "এই ধরনের পণ্য আপাতত শুধু দেখা যাবে। Simple Product সম্পাদনা করা যাবে।"
+msgid "Product not found."
+msgstr "পণ্য পাওয়া যায়নি।"
+msgid "Product name is required."
+msgstr "পণ্যের নাম দিতে হবে।"
+msgid "Enter a valid non-negative price."
+msgstr "সঠিক শূন্য বা তার বেশি মূল্য লিখুন।"
+msgid "Enter a valid non-negative sale price."
+msgstr "সঠিক শূন্য বা তার বেশি অফার মূল্য লিখুন।"
+msgid "Invalid product image."
+msgstr "পণ্যের ছবিটি সঠিক নয়।"
+msgid "One or more categories are invalid."
+msgstr "এক বা একাধিক ক্যাটাগরি সঠিক নয়।"
+msgid "Could not save the product. Check the SKU and product data."
+msgstr "পণ্য সংরক্ষণ করা যায়নি। SKU ও পণ্যের তথ্য যাচাই করুন।"
+msgid "Choose an image to upload."
+msgstr "আপলোড করার জন্য একটি ছবি নির্বাচন করুন।"
+msgid "The image could not be uploaded."
+msgstr "ছবি আপলোড করা যায়নি।"
+msgid "Upload a JPG, PNG, GIF or WebP image."
+msgstr "JPG, PNG, GIF অথবা WebP ছবি আপলোড করুন।"
+
+
+msgid "Add category"
+msgstr "ক্যাটাগরি যোগ করুন"
+
+msgid "New category name"
+msgstr "নতুন ক্যাটাগরির নাম"
+
+msgid "Category added"
+msgstr "ক্যাটাগরি যোগ হয়েছে"
+
+msgid "Could not create category."
+msgstr "ক্যাটাগরি তৈরি করা যায়নি।"
+
+msgid "Image must be 8 MB or smaller."
+msgstr "ছবির সাইজ ৮ MB বা তার কম হতে হবে।"
+
+msgid "— No parent category —"
+msgstr "— কোনো Parent Category নেই —"
+
+msgid "Product tags"
+msgstr "প্রোডাক্ট ট্যাগ"
+
+msgid "Add a new tag"
+msgstr "নতুন ট্যাগ লিখুন"
+
+msgid "Add tag"
+msgstr "ট্যাগ যোগ করুন"
+
+msgid "Product brands"
+msgstr "প্রোডাক্ট ব্র্যান্ড"
+
+msgid "Add a new brand"
+msgstr "নতুন ব্র্যান্ড লিখুন"
+
+msgid "Add brand"
+msgstr "ব্র্যান্ড যোগ করুন"
+
+msgid "No product brand taxonomy is currently registered. Install or enable a compatible brand plugin to use this field."
+msgstr "কোনো Product Brand Taxonomy পাওয়া যায়নি। এই সুবিধার জন্য উপযুক্ত Brand Plugin চালু করুন।"
+
+msgid "Could not load product categories, tags or brands."
+msgstr "ক্যাটাগরি, ট্যাগ বা ব্র্যান্ড লোড করা যায়নি।"
+
+msgid "Product slug"
+msgstr "প্রোডাক্ট স্লাগ"
+
+msgid "Featured product"
+msgstr "ফিচার্ড প্রোডাক্ট"
+
+msgid "Catalog visibility"
+msgstr "ক্যাটালগে প্রদর্শন"
+
+msgid "Shop and search results"
+msgstr "শপ ও সার্চ রেজাল্টে"
+
+msgid "Shop only"
+msgstr "শুধু শপে"
+
+msgid "Search results only"
+msgstr "শুধু সার্চ রেজাল্টে"
+
+msgid "Hidden"
+msgstr "লুকানো"
+
+msgid "Select all products"
+msgstr "সব প্রোডাক্ট নির্বাচন"
+
+msgid "Select product"
+msgstr "প্রোডাক্ট নির্বাচন"
+
+msgid "Bulk actions"
+msgstr "একাধিক প্রোডাক্টের কাজ"
+
+msgid "Publish"
+msgstr "প্রকাশ করুন"
+
+msgid "Move to draft"
+msgstr "ড্রাফটে নিন"
+
+msgid "Apply"
+msgstr "প্রয়োগ করুন"
+
+msgid "Select at least one product and a bulk action."
+msgstr "কমপক্ষে একটি প্রোডাক্ট ও একটি কাজ নির্বাচন করুন।"
+
+msgid "Move the selected products to trash?"
+msgstr "নির্বাচিত প্রোডাক্টগুলো ট্র্যাশে পাঠাবেন?"
+
+msgid "Updated {done} products; {failed} could not be updated."
+msgstr "{done}টি প্রোডাক্ট আপডেট হয়েছে; {failed}টি আপডেট করা যায়নি।"
+
+msgid "Bulk action failed."
+msgstr "একাধিক প্রোডাক্টের কাজ সম্পন্ন হয়নি।"
+
+msgid "Select products and a valid bulk action."
+msgstr "প্রোডাক্ট ও সঠিক Bulk Action নির্বাচন করুন।"
+
+msgid "This product taxonomy is not supported."
+msgstr "এই Product Taxonomy সমর্থিত নয়।"
+
+msgid "Enter a name."
+msgstr "একটি নাম লিখুন।"
+
+msgid "Invalid parent category."
+msgstr "Parent Category সঠিক নয়।"
+
+msgid "One or more product tags are invalid."
+msgstr "এক বা একাধিক Product Tag সঠিক নয়।"
+
+msgid "One or more product brands are invalid."
+msgstr "এক বা একাধিক Product Brand সঠিক নয়."
+
+msgid "Search by product name (at least 2 characters)"
+msgstr "কমপক্ষে ২ অক্ষর লিখে পণ্যের নাম দিয়ে খুঁজুন"
+
+msgid "Find products"
+msgstr "পণ্য খুঁজুন"
+
+msgid "No products selected."
+msgstr "কোনো পণ্য নির্বাচন করা হয়নি।"
+
+msgid "No matching products found."
+msgstr "মিল পাওয়া যায়নি।"
+
+msgid "Enter at least 2 characters to search."
+msgstr "খোঁজার জন্য কমপক্ষে ২টি অক্ষর লিখুন।"
+
+msgid "Could not search products."
+msgstr "পণ্য খোঁজা যায়নি।"
+
+msgid "You can select up to 50 linked products."
+msgstr "সর্বোচ্চ ৫০টি সংযুক্ত পণ্য নির্বাচন করা যাবে।"
+
+msgid "Shipping details"
+msgstr "শিপিংয়ের তথ্য"
+
+msgid "Weight"
+msgstr "ওজন"
+
+msgid "Length"
+msgstr "দৈর্ঘ্য"
+
+msgid "Width"
+msgstr "প্রস্থ"
+
+msgid "Height"
+msgstr "উচ্চতা"
+
+msgid "Shipping class"
+msgstr "শিপিং ক্লাস"
+
+msgid "No shipping class"
+msgstr "কোনো শিপিং ক্লাস নেই"
+
+msgid "Linked products"
+msgstr "সংযুক্ত পণ্য"
+
+msgid "Upsells"
+msgstr "আপসেল পণ্য"
+
+msgid "Cross-sells"
+msgstr "ক্রস-সেল পণ্য"
+
+msgid "Advanced settings"
+msgstr "অ্যাডভান্সড সেটিংস"
+
+msgid "Purchase note"
+msgstr "ক্রয়ের পর নোট"
+
+msgid "Menu order"
+msgstr "মেনুতে অবস্থান"
+
+msgid "Enable product reviews"
+msgstr "পণ্যের রিভিউ চালু রাখুন"
+
+msgid "You can link up to 50 products in each group."
+msgstr "প্রতিটি গ্রুপে সর্বোচ্চ ৫০টি পণ্য যুক্ত করা যাবে।"
+
+msgid "Category"
+msgstr "ক্যাটাগরি"
+
+msgid "Only simple and variable products are supported in this release."
+msgstr "এই সংস্করণে সাধারণ ও ভ্যারিয়েবল পণ্য সমর্থিত।"
+
+msgid "Grouped and external products are not editable yet."
+msgstr "Grouped ও External পণ্য এখনো সম্পাদনা করা যায় না।"
+
+msgid "Provide up to 10 valid variation attributes."
+msgstr "সর্বোচ্চ ১০টি সঠিক ভ্যারিয়েশন Attribute দিন।"
+
+msgid "A selected global attribute is unavailable."
+msgstr "নির্বাচিত Global Attribute পাওয়া যাচ্ছে না।"
+
+msgid "One or more global attribute values are invalid."
+msgstr "এক বা একাধিক Global Attribute-এর মান সঠিক নয়।"
+
+msgid "Add at least one attribute and mark it for variations."
+msgstr "অন্তত একটি Attribute যোগ করুন এবং Variation-এর জন্য নির্বাচন করুন।"
+
+msgid "Generate at least one variation before saving this product."
+msgstr "পণ্য সেভ করার আগে অন্তত একটি Variation তৈরি করুন।"
+
+msgid "A product can have up to 100 variations in this editor."
+msgstr "এই এডিটরে একটি পণ্যে সর্বোচ্চ ১০০টি Variation রাখা যাবে।"
+
+msgid "A variation contains an invalid attribute value."
+msgstr "একটি Variation-এ ভুল Attribute মান রয়েছে।"
+
+msgid "A selected variation does not belong to this product."
+msgstr "নির্বাচিত Variation এই পণ্যের অংশ নয়।"
+
+msgid "Variation sale price cannot exceed its regular price."
+msgstr "Variation-এর Sale Price Regular Price-এর চেয়ে বেশি হতে পারবে না।"
+
+msgid "Variation dimensions must be non-negative numbers."
+msgstr "Variation-এর ওজন ও মাপ শূন্য বা তার বেশি হতে হবে।"
+
+msgid "Invalid variation image."
+msgstr "Variation-এর ছবি সঠিক নয়।"
+
+msgid "Could not save a variation. Check that every SKU is unique."
+msgstr "Variation সেভ করা যায়নি। প্রতিটি SKU আলাদা কি না পরীক্ষা করুন।"
+
+msgid "Duplicate variation combinations are not allowed."
+msgstr "একই Attribute combination একাধিকবার রাখা যাবে না।"
